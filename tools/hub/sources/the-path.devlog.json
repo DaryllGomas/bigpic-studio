@@ -1,8 +1,8 @@
 {
  "game": "the-path",
  "title": "THE PATH",
- "version": "v0.8.2",
- "updated": "2026-11-17",
+ "version": "v0.8.3",
+ "updated": "2026-11-29",
  "now": [
   "A way on from the end of the first chapter, into the worlds beyond.",
   "A full start-to-finish pass on the first chapter with fresh eyes, fixing whatever trips you up.",
@@ -45,6 +45,21 @@
   }
  ],
  "releases": [
+  {
+   "version": "v0.8.3",
+   "date": "2026-11-29",
+   "title": "A quicker start",
+   "items": [
+    {
+     "h": "Into the basement",
+     "t": "Less waiting on a black screen after the opening terminal: the basement and the world outside now get ready in smaller steps, so the room fades in much sooner."
+    },
+    {
+     "h": "The basement",
+     "t": "A soda can that floated off the corner of the footstool now sits on it, and another sits flat on its box."
+    }
+   ]
+  },
   {
    "version": "v0.8.2",
    "date": "2026-11-17",

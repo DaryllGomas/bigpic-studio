@@ -1,6 +1,17 @@
 {
-  "newest": "2026-11-18",
+  "newest": "2026-11-29",
   "modal": [
+    {
+      "game": "the-path",
+      "gameName": "The Path",
+      "version": "v0.8.3",
+      "date": "2026-11-29",
+      "title": "A quicker start",
+      "href": "https://thepath.bigpicsolutions.com/",
+      "text": "Less waiting on a black screen after the opening terminal: the basement and the world outside now get ready in smaller steps, so the room fades in much sooner.",
+      "label": "The Path v0.8.3: A quicker start",
+      "short": "The Path v0.8.3"
+    },
     {
       "game": "the-first-world",
       "gameName": "The First World",
@@ -33,17 +44,6 @@
       "text": "The end of the chapter has its own sound now, and more to see on the way through. Play it to the end.",
       "label": "The Path v0.8.1: The pull, finished",
       "short": "The Path v0.8.1"
-    },
-    {
-      "game": "the-path",
-      "gameName": "The Path",
-      "version": "v0.8",
-      "date": "2026-11-11",
-      "title": "Voices, a smoother ride, and the pull",
-      "href": "https://thepath.bigpicsolutions.com/",
-      "text": "The people who speak now have voices: the two kids at the keyboard in the opening, your friend on the walkie through the radio's crackle, and the last words at the end. The words stay on screen too.",
-      "label": "The Path v0.8: Voices, a smoother ride, and the pull",
-      "short": "The Path v0.8"
     },
     {
       "game": "signal-arena",
@@ -92,6 +92,17 @@
   ],
   "log": [
     {
+      "game": "the-path",
+      "gameName": "The Path",
+      "version": "v0.8.3",
+      "date": "2026-11-29",
+      "title": "A quicker start",
+      "href": "https://thepath.bigpicsolutions.com/",
+      "text": "Less waiting on a black screen after the opening terminal: the basement and the world outside now get ready in smaller steps, so the room fades in much sooner.",
+      "label": "The Path v0.8.3: A quicker start",
+      "short": "The Path v0.8.3"
+    },
+    {
       "game": "the-first-world",
       "gameName": "The First World",
       "version": "v0.12.4",
@@ -134,17 +145,6 @@
       "text": "The people who speak now have voices: the two kids at the keyboard in the opening, your friend on the walkie through the radio's crackle, and the last words at the end. The words stay on screen too.",
       "label": "The Path v0.8: Voices, a smoother ride, and the pull",
       "short": "The Path v0.8"
-    },
-    {
-      "game": "the-path",
-      "gameName": "The Path",
-      "version": "v0.7",
-      "date": "2026-11-08",
-      "title": "The town, the delivery, and a fairer fight",
-      "href": "https://thepath.bigpicsolutions.com/",
-      "text": "The dark boxes behind the shops are real buildings now: red brick, painted brick and stucco, full rows of windows with lamps and blinds behind them, shop fronts with awnings, back lanes and parking…",
-      "label": "The Path v0.7: The town, the delivery, and a fairer fight",
-      "short": "The Path v0.7"
     },
     {
       "game": "signal-arena",
