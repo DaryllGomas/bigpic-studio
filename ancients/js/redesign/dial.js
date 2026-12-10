@@ -365,7 +365,7 @@ function renderTeaser(artifacts) {
   );
   const link = el("a", "dial-teaser__link");
   link.href = "artifacts.html";
-  link.setAttribute("aria-label", "Explore remarkable objects from our past");
+  link.setAttribute("aria-label", "Artifacts: explore remarkable objects from our past");
   link.append(thumbs, copy);
   teaser.append(link);
 }
